@@ -1,2 +1,2 @@
 # simple-e-commerce-project
-Basic front-end e-commerce website using HTML, CSS, and JavaScript
+Responsive e-commerce frontend website with product listings, login page, shopping cart and automatic price calculation using HTML, CSS and JavaScript.
